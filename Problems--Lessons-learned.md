@@ -1,0 +1,4 @@
+**Problems and lessons learned**
+1. A problem faced for the team was the implementation of classes being placed inside the corresponding views after the selection of the desired activity. Table Views would not become generated after selecting the activity type. This did become resolved.
+2. The largest problem the team faced was the continuation of the activity log. Items would be written over multiple times throughout the navigation testing as new values would be set to the user's time spent and specific activity. Many times the data collection was re-made to properly capture times spent in instructions even when moving back and forth between them. This issue did become resolved. 
+3. The third and active issue for the team is the voice recording capabilities within the response view. The development team was not able to construct it into working order. The button preforms without crashing the application, but we are receiving no sign of recording sounds.
